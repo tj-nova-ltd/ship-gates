@@ -9,7 +9,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = "Mozilla/5.0 (compatible; shipgates/0.1; +https://github.com/tj-nova-labs/ship-gates)"
+UA = "Mozilla/5.0 (compatible; shipgates/0.1; +https://github.com/tj-nova-ltd/ship-gates)"
 
 
 class Report:

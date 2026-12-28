@@ -14,9 +14,9 @@ keywords = ["static-site", "deploy", "favicon", "robots.txt", "ai-crawlers", "se
 classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Operating System :: OS Independent", "Topic :: Internet :: WWW/HTTP :: Site Management"]
 
 [project.urls]
-Homepage = "https://github.com/tj-nova-labs/ship-gates"
-Source = "https://github.com/tj-nova-labs/ship-gates"
-Issues = "https://github.com/tj-nova-labs/ship-gates/issues"
+Homepage = "https://github.com/tj-nova-ltd/ship-gates"
+Source = "https://github.com/tj-nova-ltd/ship-gates"
+Issues = "https://github.com/tj-nova-ltd/ship-gates/issues"
 
 [project.scripts]
 shipgates = "shipgates.cli:main"

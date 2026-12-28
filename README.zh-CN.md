@@ -2,7 +2,7 @@
 
 <p align="center"><b>静态网站上线前的命令行和 GitHub Action：抓出漏到线上的 .env、.git（哪怕站点对任何路径都回 200）、会把私有路径漏给 AI 爬虫的 robots.txt、本地死链和坏掉的网站图标。不依赖任何第三方包。</b></p>
 
-<p align="center"><a href="https://github.com/tj-nova-labs/ship-gates/actions/workflows/ci.yml"><img src="https://github.com/tj-nova-labs/ship-gates/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <a href="https://pypi.org/project/ship-gates/"><img src="https://img.shields.io/pypi/v/ship-gates" alt="PyPI"></a></p>
+<p align="center"><a href="https://github.com/tj-nova-ltd/ship-gates/actions/workflows/ci.yml"><img src="https://github.com/tj-nova-ltd/ship-gates/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <a href="https://pypi.org/project/ship-gates/"><img src="https://img.shields.io/pypi/v/ship-gates" alt="PyPI"></a></p>
 
 ## 上手
 
